@@ -25,8 +25,7 @@ A fonte Roboto é carregada do Google Fonts. Sem internet, a página usa Arial n
 ```
 ├── index.html      Conteúdo da página
 ├── style.css       Estilos, com comentários sobre o posicionamento
-├── images/         Prints do app (print_1 a print_4)
-└── docs/plan.md    Plano com os requisitos do projeto
+└── images/         Prints do app (print_1 a print_4)
 ```
 
 ## Como o layout funciona
